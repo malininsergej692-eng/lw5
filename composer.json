@@ -1,0 +1,16 @@
+{
+    "name": "snack/library",
+    "description": "Library for ChocolateFactory and Snack",
+    "autoload": {
+        "psr-4": {
+            "SnackLibrary\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^3.8",
+        "phpstan/phpstan": "^1.10"
+    }
+}
